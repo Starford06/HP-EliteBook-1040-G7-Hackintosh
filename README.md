@@ -75,7 +75,7 @@ no Broadcom card, no root patches, no OCLP.
 | Audio (speakers/headphones) | ✅ | AppleALC `alcid=66`. If sound ever breaks: full shutdown, wait ~10 s, power on — a plain reboot may not fix it |
 | Microphone | ⚠️ | Needs the separate [LatSOF](https://github.com/pokipoi/LatSOF-Audio) kext in `/Library/Extensions` (not part of this EFI) |
 | Keyboard / trackpad / touchscreen | ✅ | VoodooPS2 + VoodooI2C. Touch gestures need the user-space `xe-toque` app |
-| USB-A / USB-C | ✅ | Full USBToolBox map incl. USB-C SuperSpeed on the TXHC controller (see below) |
+| USB-A / USB-C | ✅ | Full USBToolBox map incl. USB-C SuperSpeed on the TXHC controller (see below). Device detection verified on both port types, 2026-12-17 |
 | Camera | ✅ | Mapped internal (type 255) |
 | Battery / CPU power | ✅ | VirtualSMC + CPUFriend (LFM 1200 MHz, EPP `0x00`) |
 | Fingerprint reader | ❌ | Synaptics reader is mapped on USB but has no macOS driver — no Touch ID |
