@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/social-preview.png" alt="HP EliteBook x360 1040 G7 Hackintosh EFI" width="100%">
+
 # HP EliteBook x360 1040 G7 — Hackintosh EFI
 
 ### macOS Sonoma 14.8.9 · OpenCore 1.0.8 · AirDrop + Continuity on Intel AX201
