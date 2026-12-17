@@ -70,7 +70,7 @@ no Broadcom card, no root patches, no OCLP.
 | Bluetooth | ✅ | IntelBluetoothFirmware 2.5.3 + BTLEAdvFixup 0.9.13 + BlueToolFixup |
 | AirDrop iPhone → Mac | ✅ | Verified on the reference machine |
 | AirDrop Mac → iPhone | ✅ | Verified working both ways on beta.4 (2026-12-17) — the queue-cleanup fix did its job |
-| Handoff / Universal Clipboard / Auto Unlock | ⚠️ | AWDL is up and macOS reports Auto Unlock supported; clipboard/Handoff ride the same path, not yet separately verified |
+| Handoff / Universal Clipboard / Auto Unlock | ⚠️ | Require the **same Apple ID** on both devices — untested on the reference machine (different IDs). The AWDL path they need is verified working via AirDrop, and macOS reports Auto Unlock supported |
 | Graphics acceleration | ✅ | UHD spoof, no connector patches |
 | Audio (speakers/headphones) | ✅ | AppleALC `alcid=66`. If sound ever breaks: full shutdown, wait ~10 s, power on — a plain reboot may not fix it |
 | Microphone | ⚠️ | Needs the separate [LatSOF](https://github.com/pokipoi/LatSOF-Audio) kext in `/Library/Extensions` (not part of this EFI) |
