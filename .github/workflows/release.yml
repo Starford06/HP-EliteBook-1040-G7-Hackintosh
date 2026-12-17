@@ -1,0 +1,37 @@
+name: Build and release EFI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "VERSION"
+      - "EFI/**"
+      - "acpi/**"
+      - "scripts/**"
+      - ".github/workflows/release.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build EFI
+        run: bash scripts/build-efi.sh
+
+      - name: Read version
+        id: v
+        run: echo "version=$(cat VERSION)" >> "$GITHUB_OUTPUT"
+
+      - name: Create release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.v.outputs.version }}
+          name: HP EliteBook 1040 G7 Sonoma AirDrop EFI v${{ steps.v.outputs.version }}
+          body_path: RELEASE_NOTES.md
+          files: HP-EliteBook-1040-G7-Sonoma-AirDrop-EFI-v${{ steps.v.outputs.version }}.zip
+          fail_on_unmatched_files: true
