@@ -44,7 +44,6 @@ no Broadcom card, no root patches, no OCLP.
 
 ![System at a glance](assets/specs-card.png)
 
-![Desktop — macOS Sonoma running on the 1040 G7](assets/desktop.jpg)
 
 ## 🖥️ Hardware
 
