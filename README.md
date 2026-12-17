@@ -8,7 +8,7 @@
 [![OpenCore](https://img.shields.io/badge/OpenCore-1.0.8-2ea44f)](https://github.com/acidanthera/OpenCorePkg)
 [![AirDrop](https://img.shields.io/badge/AirDrop-ForbiddenItlwm%200.7.0--beta.4-1f6feb)](https://github.com/retropineaple/ForbiddenItlwm)
 [![Build](https://img.shields.io/github/actions/workflow/status/Starford06/HP-EliteBook-1040-G7-Hackintosh/release.yml?label=EFI%20build)](https://github.com/Starford06/HP-EliteBook-1040-G7-Hackintosh/actions)
-[![Latest release](https://img.shields.io/github/v/release/Starford06/HP-EliteBook-1040-G7-Hackintosh)](https://github.com/Starford06/HP-EliteBook-1040-G7-Hackintosh/releases)
+[![Latest release](https://img.shields.io/github/v/release/Starford06/HP-EliteBook-1040-G7-Hackintosh?cacheSeconds=1800)](https://github.com/Starford06/HP-EliteBook-1040-G7-Hackintosh/releases)
 
 A tested OpenCore EFI for the **HP EliteBook x360 1040 G7** running macOS Sonoma,
 with working **AirDrop and Continuity over the stock Intel Wi-Fi 6 AX201** —
