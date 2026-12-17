@@ -69,7 +69,7 @@ no Broadcom card, no root patches, no OCLP.
 | Wi-Fi | ✅ | ForbiddenItlwm 0.7.0-beta.4 (Sonoma build) |
 | Bluetooth | ✅ | IntelBluetoothFirmware 2.5.3 + BTLEAdvFixup 0.9.13 + BlueToolFixup |
 | AirDrop iPhone → Mac | ✅ | Verified on the reference machine |
-| AirDrop Mac → iPhone | ⚠️ | Weak direction upstream; beta.4 queue-cleanup fix targets failed sends — retest pending |
+| AirDrop Mac → iPhone | ✅ | Verified working both ways on beta.4 (2026-12-17) — the queue-cleanup fix did its job |
 | Handoff / Universal Clipboard / Auto Unlock | ⚠️ | AWDL is up and macOS reports Auto Unlock supported; clipboard/Handoff ride the same path, not yet separately verified |
 | Graphics acceleration | ✅ | UHD spoof, no connector patches |
 | Audio (speakers/headphones) | ✅ | AppleALC `alcid=66`. If sound ever breaks: full shutdown, wait ~10 s, power on — a plain reboot may not fix it |
